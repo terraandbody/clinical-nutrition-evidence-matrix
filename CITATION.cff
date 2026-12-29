@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this clinical trial evidence matrix, please cite it as below."
+title: "Terra & Body Clinical Nutrition & Organ Health Evidence Matrix"
+type: dataset
+authors:
+  - name: "Terra & Body Editorial & Research Team"
+    website: "https://terraandbody.com/editorial-team"
+repository-code: "https://github.com/terraandbody/clinical-nutrition-evidence-matrix"
+url: "https://terraandbody.com/research/"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-30"
+keywords:
+  - clinical-nutrition
+  - pubmed
+  - pmc
+  - liver-health
+  - kidney-health
+  - eye-health
+  - evidence-based-medicine

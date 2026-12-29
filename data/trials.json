@@ -1,0 +1,28 @@
+{
+  "dataset_name": "Terra & Body Clinical Nutrition & Organ Health Evidence Matrix",
+  "publisher": {
+    "name": "Terra & Body",
+    "url": "https://terraandbody.com/",
+    "editorial_policy": "https://terraandbody.com/editorial-policy",
+    "repository": "https://github.com/terraandbody/clinical-nutrition-evidence-matrix"
+  },
+  "license": "CC-BY-4.0",
+  "last_updated": "2026-12-30T00:00:00-05:00",
+  "total_audits": 1,
+  "trials": [
+    {
+      "audit_id": "TB-KID-001",
+      "organ_hub": "Kidneys",
+      "intervention": "Fresh Lemon Juice (60 mL twice daily)",
+      "pmid": "VERIFY_FROM_PAGE",
+      "pmcid": "VERIFY_FROM_PAGE",
+      "study_design": "Phase III PROBE RCT",
+      "sample_size_n": null,
+      "duration": "VERIFY_FROM_PAGE",
+      "primary_outcome_summary": "VERIFY_FROM_PAGE",
+      "safety_caveat": "VERIFY_FROM_PAGE",
+      "audit_url": "https://terraandbody.com/research/lemon-juice-calcium-oxalate-probe-rct",
+      "last_audited_iso": "2026-12-09T00:00:00-05:00"
+    }
+  ]
+}
